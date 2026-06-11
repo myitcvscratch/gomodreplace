@@ -1,7 +1,12 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+
+	"rsc.io/quote"
+)
 
 func main() {
-	fmt.Println("gomodreplace: inert replace directive (replaced module not imported)")
+	fmt.Println("gomodreplace: active replace directive in effect")
+	fmt.Println("quote.Glass() =", quote.Glass())
 }

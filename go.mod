@@ -2,5 +2,12 @@ module github.com/myitcvscratch/gomodreplace
 
 go 1.21
 
-// rsc.io/quote is NOT required/imported by this module, so this replace is inert.
+require rsc.io/quote v1.5.2
+
+require (
+	golang.org/x/text v0.0.0-20170915032832-14c0d48ead0c // indirect
+	rsc.io/sampler v1.3.0 // indirect
+)
+
+// Active replace: redirects the required dependency to a different version.
 replace rsc.io/quote v1.5.2 => rsc.io/quote v1.5.1
