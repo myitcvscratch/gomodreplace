@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("gomodreplace: control build, no replace directive")
+	fmt.Println("gomodreplace: inert replace directive (replaced module not imported)")
 }
